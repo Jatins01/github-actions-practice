@@ -16,3 +16,6 @@ jobs:
       - name: Checkout/Clone the Code
         uses: actions/checkout@v7                 # insted of run: git clone url ..... to automate the cloning
         
+      # this step will install the linting tool
+      - name: Install Linter
+        run: pip install ruff
